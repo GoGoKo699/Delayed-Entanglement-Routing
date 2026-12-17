@@ -83,7 +83,7 @@ B'_{\pi\sigma}=\sqrt2 G_{\pi\sigma}
 For a cell with five demands, using trace-one positive semidefinite matrices of dimension three gives
 
 ```math
-\sum_{\pi<\sigma}\mathrm{Tr}(S_\pi S_\sigma)
+\sum_{\pi\lt\sigma}\mathrm{Tr}(S_\pi S_\sigma)
 =\frac{\mathrm{Tr}[(\sum_\pi S_\pi)^2]-\sum_\pi\mathrm{Tr}(S_\pi^2)}{2}
 \ge\frac{25/3-5}{2}=5/3.
 ```
@@ -107,7 +107,7 @@ Solving the linear inequality bounds the complete singleton/five-demand partitio
 
 ```math
 \frac{1}{6}\left[1+\frac{\lambda_0-p(1-1/b)}{1+p/b}\right]
-\approx0.710935413731538 < F_{\mathrm{ach}}.
+\approx0.710935413731538 \lt F_{\mathrm{ach}}.
 ```
 
 The singleton contribution is at most one. All estimates apply to arbitrary local unitary target products and all early flags. Continuous outcomes can use integrals and the compact Hilbert–Schmidt kernel above; rank-one refinement can attach the old correction to every new suboutcome.
@@ -186,7 +186,7 @@ Vector Cauchy bounds this by $`L+\sqrt{L[L-(1+y)ua^2]}`$: the vector (H,K) is a 
 ```math
 3+at+\sqrt{(3+at)(3+at-2ua^2)}\le6+2at-ua^2\le6+2t^2.
 ```
-For the last step, if $`u\ge1/2`$, the quadratic $`2at-ua^2`$ has unconstrained maximum $`t^2/u\le2t^2`$; if $`u<1/2`$, then $`t/u>1`$, hence it is increasing in a on [0,1] and at a=1 has $`2t-u\le2t^2`$ by $`(1-t)^2\ge0`$.
+For the last step, if $`u\ge1/2`$, the quadratic $`2at-ua^2`$ has unconstrained maximum $`t^2/u\le2t^2`$; if $`u\lt 1/2`$, then $`t/u\gt 1`$, hence it is increasing in a on [0,1] and at a=1 has $`2t-u\le2t^2`$ by $`(1-t)^2\ge0`$.
 
 ### Schur row estimate and Gram norm
 
