@@ -48,6 +48,8 @@ This is exact in the local-unitary model. The corresponding arbitrary integer-di
 
 - [Zero-memory frontier](fidelity-frontier.md): for arbitrary request families the exact value is a minimax optimization of the Gram matrix of canonical Bell-product targets. For universal demand on $`n=2t`$ users this simplifies to $`2^t/\binom{2t}{t}`$.
 
+- [One-bit advice frontier for six users](one-bit-advice.md): a separate uniform permutation average-demand model with an early helper bit. With no retained qubit its exact optimum is 5/8. With one qubit the construction is exact for binary projective late readouts and Pauli endpoint corrections, and arbitrary POVMs/individual unitaries obey an improved converse with a remaining optimality gap. This result is not a new worst-demand formula.
+
 ## Constructive implementation
 
 For an even component of size $`m`$, let $`X_C`$ and $`Z_C`$ be the products of the corresponding one-qubit Paulis on all hub halves in the component. Each matching's Bell measurement has two commuting pair-parity checks per edge; their component products are exactly the two common checks. The hub can measure these checks without resolving a demand. It releases two quantum dimensions in qubit units by storing the two classical signs.

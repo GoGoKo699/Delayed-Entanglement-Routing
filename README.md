@@ -41,6 +41,24 @@ F^*(0)=\frac{2^t}{\binom{2t}{t}}.
 
 Thus free classical flags do not replace the quantum memory needed for flexible simultaneous entanglement delivery. An exact zero-memory minimax optimization also holds for arbitrary matching families.
 
+## One-bit assistance for six users
+
+For the six equally likely A-to-B permutations, give the hub one early helper bit about the future demand, followed by the full demand only after compression. With no retained qubit the exact mean whole-product squared fidelity is 5/8. With one retained qubit, the bit testing whether the third A user is paired to the third B user achieves
+
+```math
+F_{\mathrm{ach}}=\frac{5(1+1/\sqrt2)}{12}\approx0.7112944922.
+```
+
+This is the exact optimum for binary projective late readouts with Pauli endpoint corrections (arbitrary early compression). For arbitrary late POVMs and individual local unitary corrections, the optimum lies between this value and the upper bound
+
+```math
+\frac{2+3\sqrt2/4+\sqrt7/2}{6}\approx0.7305893046.
+```
+
+All 32 bit partitions are accounted for; only the nine equivalent tests of a single specified edge remain potentially competitive. The unrestricted quartet optimum is open. See [the construction and finite tradeoff](science/one-bit-advice.md) and [its converse appendix](science/advice-converses.md).
+
+Sister project: [Entanglement Matching Metadata](https://github.com/GoGoKo699/Entanglement-Matching-Metadata). It studies hidden link association and limited classical side information; this extension turns one early bit about a future pairing into a coherent-memory/fidelity tradeoff.
+
 ## Read the science
 
 | To inspect | Read |
@@ -48,6 +66,7 @@ Thus free classical flags do not replace the quantum memory needed for flexible 
 | Operational model and precise results | [Model](science/model.md) |
 | Exact graph law, online acquisition, robust converse | [Memory law](science/memory-law.md) |
 | Optimal two-demand fidelity and zero-memory optimization | [Fidelity frontier](science/fidelity-frontier.md) |
+| One early helper bit, six-user construction, restricted optimum and unrestricted bounds | [One-bit advice](science/one-bit-advice.md), [converse appendix](science/advice-converses.md) |
 | Significance and boundaries | [Scope](science/scope.md) |
 | Prior work and attribution | [Related work](science/related-work.md), [bibliography](references/references.bib) |
 
@@ -62,6 +81,7 @@ From the repository root, with Python 3.11+:
 ```bash
 python -m pip install -r verification/requirements.txt
 python verification/verify_matching_memory.py
+python verification/verify_one_bit_advice.py
 python verification/check_navigation.py
 ```
 
@@ -69,7 +89,7 @@ See [verification](verification/README.md) for expected results and their limita
 
 ## Scope
 
-The resource is the dimension of the persistent hub register at the specified cut, not total installed hardware, total entanglement cost, latency, generation rate, or lifetime. All original user-hub links are supplied and counted; no extra interclient quantum links or shared entanglement are furnished. Exact online memory is measured after each acquired subset is processed. The fidelity law uses one-way hub messages and endpoint local unitary corrections, with the entire target matching scored jointly. A general positive-memory fidelity frontier for more than two requests, unrestricted approximate endpoint LOCC, noisy hardware and physical routing costs remain separate questions.
+The resource is the dimension of the persistent hub register at the specified cut, not total installed hardware, total entanglement cost, latency, generation rate, or lifetime. All original user-hub links are supplied and counted; no extra interclient quantum links or shared entanglement are furnished. Exact online memory is measured after each acquired subset is processed. The fidelity law uses one-way hub messages and endpoint local unitary corrections, with the entire target matching scored jointly. The advice-assisted result uses an average over a specific uniform six-demand family, not the base worst-demand score. A general positive-memory fidelity frontier for more than two requests, unrestricted approximate endpoint LOCC, noisy hardware and physical routing costs remain separate questions.
 
 ## Purpose and contact
 

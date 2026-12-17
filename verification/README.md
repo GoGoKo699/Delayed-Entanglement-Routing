@@ -5,6 +5,7 @@ Run from the root with Python 3.11+:
 ```bash
 python -m pip install -r verification/requirements.txt
 python verification/verify_matching_memory.py
+python verification/verify_one_bit_advice.py
 python verification/check_navigation.py
 ```
 
@@ -18,5 +19,7 @@ PASS: all-matchings Gram row-sum and zero-memory frontier at n=2,4,6,8.
 ```
 
 The script uses a fixed random seed where it samples larger matching families. Numerical matrix checks use floating-point tolerances; the integer-label algebra and component checks are exact. The finite suite is corroboration of important ingredients, not an exhaustive test of all instruments or a proof of the lower bounds. The [analytic proof of the memory law](../science/memory-law.md) and [fidelity frontier](../science/fidelity-frontier.md) establish the general claims.
+
+The advice-specific script checks six canonical Gram vectors, fifteen full Bell-label overlap matrices (including syndrome zeros), all 32 partitions and their bound tables, explicit four-target logical factorization, the completeness of the residual Pauli orbit, and the analytical upper-bound margins. It reports attained fidelity 0.711294492161, unrestricted upper 0.730589304552, and strict exclusion of the singleton and mixed triple classes. These are corroborations of the [advice construction](../science/one-bit-advice.md) and [analytical converses](../science/advice-converses.md), not a global numerical optimization or a new upper-bound proof.
 
 The navigation check verifies local links and the milestone identifier count; it is not a hosted rendering check, a proof audit, or an external link checker.

@@ -4,13 +4,14 @@ The aim is to understand how a small amount of **classical choice information** 
 
 - [Start the 30-milestone understanding map](milestones.md).
 - [Start with the scientific model](../science/model.md).
+- [Explore one early advice bit and one retained qubit](../science/one-bit-advice.md).
 - [Read the exact memory law](../science/memory-law.md) or [the fidelity frontier](../science/fidelity-frontier.md).
 
 ## One educational anchor
 
 John Watrous, *The Theory of Quantum Information*, Cambridge University Press, 2018, ISBN 978-1-107-18056-7. [Author's manuscript and errata](https://cs.uwaterloo.ca/~watrous/TQI/). The author's freely accessible manuscript is for personal use; this repository links to it rather than redistributing it.
 
-The book develops the finite-dimensional state/channel/measurement language used here, the entropy inequalities in the converse, the Weyl operators underlying the constructions, and the distinction between quantum and classical resources in entanglement protocols. It does **not** supply the delayed matching theorem; this project develops the matching geometry, its parity subspaces, the converse and fidelity construction separately.
+The book develops the finite-dimensional state/channel/measurement language used here, the entropy inequalities in the converse, the Weyl operators underlying the constructions, and the distinction between quantum and classical resources in entanglement protocols. It does **not** supply the delayed matching theorem; this project develops the matching geometry, its parity subspaces, the converse and fidelity construction separately. The [advice extension](../science/one-bit-advice.md) also uses W1–W4 to build a permutation Gram matrix, a covariant residual-state measurement and operator-norm upper bounds. It distinguishes average demand fidelity from the original worst-demand fidelity.
 
 ### Anchor-to-project bridge
 
@@ -33,4 +34,4 @@ The numbered references W1–W6 below identify **sections**, not chapters the re
 4. Entropy is in bits. A conditional state of rank at most the retained quantum dimension has entropy no greater than the base-two logarithm of that dimension. The project applies this to the conditional user state, *not* the unconditional mixture over hub flags.
 5. Bell pairs have two commuting parity observables on their two qubits. Tensor-product Paulis are developed in W4, but the graph of possible pairing requests, intersecting stabilizer algebras, logical basis changes and alternating-cycle overlap calculation are project-specific bridges.
 
-The background phase (M01–M12) builds this language from local state objects to the complete task. The innovation phase (M13–M30) establishes the exact law, the constructive saving and the fidelity frontier, ending with the scientific consequences and boundaries. The map is about the project's intrinsic ideas, independent of any reader's current skills.
+The background phase (M01–M12) builds this language from local state objects to the complete task. The innovation phase (M13–M30) establishes the exact law, the constructive saving and the fidelity frontier, ending with the one-bit tradeoff, scientific consequences and boundaries. The map is about the project's intrinsic ideas, independent of any reader's current skills.
