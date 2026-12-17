@@ -17,7 +17,7 @@ is the conditional all-trials fidelity. Thus an advice-cell sum is at most the o
 \Big\|\sum_{\pi\in S} W_\pi\Big\|=\big\|[V_\pi^\dagger V_\sigma]_{\pi,\sigma\in S}\big\|.
 ```
 
-The latter is bounded by the largest eigenvalue of the nonnegative symmetric scalar matrix whose entries bound block norms. This follows from applying the triangle inequality to each block row, then taking the Euclidean norm over the rows. Diagonal entries are at most one; off-diagonal norms are bounded by the Hilbert–Schmidt estimate $`\sqrt D G_{\pi\sigma}`$, because $`\operatorname{Tr} W_\pi W_\sigma\le D G_{\pi\sigma}^2`$ with retained dimension D. This proves the raw Gram bound in the main result for all early flags, with no stabilizer restriction.
+The latter is bounded by the largest eigenvalue of the nonnegative symmetric scalar matrix whose entries bound block norms. This follows from applying the triangle inequality to each block row, then taking the Euclidean norm over the rows. Diagonal entries are at most one; off-diagonal norms are bounded by the Hilbert–Schmidt estimate $`\sqrt D G_{\pi\sigma}`$, because $`\mathrm{Tr} W_\pi W_\sigma\le D G_{\pi\sigma}^2`$ with retained dimension D. This proves the raw Gram bound in the main result for all early flags, with no stabilizer restriction.
 
 ## Sharp projective-Pauli bound
 
@@ -58,18 +58,18 @@ Put $`k=3/2-\sqrt2`$ and $`\alpha=k/(1+2k)=(2-\sqrt2)/8`$. For t in [-1,1], the 
 
 follows from $`(1+t/2-\sqrt{1+t})/t^2=1/[2(1+\sqrt{1+t})^2]\ge k`$ by continuity at zero. Thus each weighted row mean of K is at most $`1-k n_i^T S_\sigma n_i`$; similarly for columns.
 
-For s positive choose nonnegative unit top singular functions h,g. The top singular value is attained for this Hilbert–Schmidt kernel, and absolute values do not decrease the objective. Cauchy–Schwarz on every row and column gives $`sh_i,sg_j\le1`$. Set $`\delta=1-s^2`$ and $`S_\pi^h=\sum_iw_i h_i^2 n_i n_i^T`$. The matrix $`S_\pi-s^2S_\pi^h`$ is positive semidefinite of trace delta, and analogously for the other demand. Since $`S_\sigma\le I`$, writing $`T=\operatorname{Tr}(S_\pi S_\sigma)`$ yields
+For s positive choose nonnegative unit top singular functions h,g. The top singular value is attained for this Hilbert–Schmidt kernel, and absolute values do not decrease the objective. Cauchy–Schwarz on every row and column gives $`sh_i,sg_j\le1`$. Set $`\delta=1-s^2`$ and $`S_\pi^h=\sum_iw_i h_i^2 n_i n_i^T`$. The matrix $`S_\pi-s^2S_\pi^h`$ is positive semidefinite of trace delta, and analogously for the other demand. Since $`S_\sigma\le I`$, writing $`T=\mathrm{Tr}(S_\pi S_\sigma)`$ yields
 
 ```math
-\operatorname{Tr}(S_\pi^h S_\sigma)\ge(T-\delta)/s^2,
-\qquad \operatorname{Tr}(S_\pi S_\sigma^g)\ge(T-\delta)/s^2.
+\mathrm{Tr}(S_\pi^h S_\sigma)\ge(T-\delta)/s^2,
+\qquad \mathrm{Tr}(S_\pi S_\sigma^g)\ge(T-\delta)/s^2.
 ```
 
 Use $`2hg\le h^2+g^2`$ and the weighted row and column means to obtain
 
 ```math
 s=\mathbb E_{w,w'}[hgK]\le1-\frac{k}{2}
-[\operatorname{Tr}(S_\pi^h S_\sigma)+\operatorname{Tr}(S_\pi S_\sigma^g)]
+[\mathrm{Tr}(S_\pi^h S_\sigma)+\mathrm{Tr}(S_\pi S_\sigma^g)]
 \le1-k(T-\delta)/s^2.
 ```
 
@@ -77,14 +77,14 @@ Rearranging gives $`T\le(1-s)(1+s+s^2/k)\le(1-s)(2+1/k)`$, hence $`s\le1-\alpha 
 
 ```math
 B'_{\pi\sigma}=\sqrt2 G_{\pi\sigma}
-[1-\alpha\operatorname{Tr}(S_\pi S_\sigma)].
+[1-\alpha\mathrm{Tr}(S_\pi S_\sigma)].
 ```
 
 For a cell with five demands, using trace-one positive semidefinite matrices of dimension three gives
 
 ```math
-\sum_{\pi<\sigma}\operatorname{Tr}(S_\pi S_\sigma)
-=\frac{\operatorname{Tr}[(\sum_\pi S_\pi)^2]-\sum_\pi\operatorname{Tr}(S_\pi^2)}{2}
+\sum_{\pi<\sigma}\mathrm{Tr}(S_\pi S_\sigma)
+=\frac{\mathrm{Tr}[(\sum_\pi S_\pi)^2]-\sum_\pi\mathrm{Tr}(S_\pi^2)}{2}
 \ge\frac{25/3-5}{2}=5/3.
 ```
 
@@ -132,7 +132,7 @@ Refine B's POVM to rank-one effects $`w_y|u_y\rangle\langle u_y|`$, with unit $`
 
 Fix outcomes y,z, put $`t=|\langle u_y,u_z\rangle|`$, and label B's edges by which A and C share (first and second, respectively, with the remaining edge third). Choose phases of the individual Bell states of $`\psi_y,\psi_z`$ so that their per-edge overlaps $`a,b,c`$ are nonnegative. Each Bell pair matrix is $`U/\sqrt2`$, and up to phase choose $`U\in SU(2)`$, which has real unit quaternion coordinates. Thus all the two-Bell-product overlaps here are real, and the chosen phases change at most an irrelevant overall phase of each matching product.
 
-The scalar products of any unit real vector against two unit vectors with mutual scalar product a have product in $`[(a-1)/2,(a+1)/2]`$, by the eigenvalues of the symmetric outer product. On the common edge, this bounds the product of the two A-to-B edge overlaps. On the remaining four-cycle, choose endpoint-local unitaries to make the B_y edge quaternions identity. The B_z edge quaternions Q,R have scalar parts b,c. The two A cycle edge quaternions X,Y are arbitrary. Orient the four-cycle edges A-to-B, using coefficient matrices U for each pair. Then the normalized trace contraction on the cycle equals $`\tfrac12\operatorname{Tr}(X Y)`$, up to inversions of X,Y; for B_z the analogous trace equals $`\tfrac12\operatorname{Tr}(Q X R Y)`$ up to inversions of Q,R. Indeed, for matching products with edge coefficient matrices U_i and V_i on a transposition, the contraction is $`\operatorname{Tr}(U_1^\dagger V_1 U_2^\dagger V_2)/4`$. For fixed X, both normalized traces are real scalar products of Y with two unit quaternion vectors, whose mutual scalar product is $`\operatorname{Re}(Q X R X^{-1})`$, up to inversions and conjugations preserving their scalar parts. Quaternion conjugation rotates the vector part, so that mutual scalar product lies in $`[bc-h_a,bc+h_a]`$, where $`h_a=\sqrt{1-b^2}\sqrt{1-c^2}`$. Hence the product of normalized cycle traces is in $`[(bc-h_a-1)/2,(bc+h_a+1)/2]`$.
+The scalar products of any unit real vector against two unit vectors with mutual scalar product a have product in $`[(a-1)/2,(a+1)/2]`$, by the eigenvalues of the symmetric outer product. On the common edge, this bounds the product of the two A-to-B edge overlaps. On the remaining four-cycle, choose endpoint-local unitaries to make the B_y edge quaternions identity. The B_z edge quaternions Q,R have scalar parts b,c. The two A cycle edge quaternions X,Y are arbitrary. Orient the four-cycle edges A-to-B, using coefficient matrices U for each pair. Then the normalized trace contraction on the cycle equals $`\tfrac12\mathrm{Tr}(X Y)`$, up to inversions of X,Y; for B_z the analogous trace equals $`\tfrac12\mathrm{Tr}(Q X R Y)`$ up to inversions of Q,R. Indeed, for matching products with edge coefficient matrices U_i and V_i on a transposition, the contraction is $`\mathrm{Tr}(U_1^\dagger V_1 U_2^\dagger V_2)/4`$. For fixed X, both normalized traces are real scalar products of Y with two unit quaternion vectors, whose mutual scalar product is $`\mathrm{Re}(Q X R X^{-1})`$, up to inversions and conjugations preserving their scalar parts. Quaternion conjugation rotates the vector part, so that mutual scalar product lies in $`[bc-h_a,bc+h_a]`$, where $`h_a=\sqrt{1-b^2}\sqrt{1-c^2}`$. Hence the product of normalized cycle traces is in $`[(bc-h_a-1)/2,(bc+h_a+1)/2]`$.
 
 The total overlap normalization on both cycles is $`1/2`$ times the common-edge scalar product and normalized four-cycle trace. Multiplying the intervals and the squared normalization $`1/4`$, every A target phi satisfies
 ```math
@@ -202,7 +202,7 @@ For A,C the ordinary pair Gram bound gives $`\|W_A+W_C\|\le1+\sqrt2/4`$. The Gra
 ```math
 \begin{pmatrix}1+\sqrt2/4&\sqrt{7/8}\\ \sqrt{7/8}&1\end{pmatrix}.
 ```
-Consequently any mixed 3+3 advice split has average at most $`(2+\sqrt2/4+\sqrt{29/8})/6\approx0.709582777843209`$, strictly below the benchmark $`5(1+1/\sqrt2)/12=0.7112944921610614`$. The all-same-parity 3+3 split is bounded by the smaller ordinary Gram cap $`(1+\sqrt2/2)/3`$.
+Consequently any mixed 3+3 advice split has average at most $`(2+\sqrt2/4+\sqrt{29/8})/6\approx0.709582777843209`$, strictly below the benchmark $`5(1+1/\sqrt2)/12\approx0.7112944921610614`$. The all-same-parity 3+3 split is bounded by the smaller ordinary Gram cap $`(1+\sqrt2/2)/3`$.
 
 ### Quartet extension
 
