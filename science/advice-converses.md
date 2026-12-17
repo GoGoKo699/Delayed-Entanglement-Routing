@@ -137,8 +137,14 @@ The scalar products of any unit real vector against two unit vectors with mutual
 The total overlap normalization on both cycles is $`1/2`$ times the common-edge scalar product and normalized four-cycle trace. Multiplying the intervals and the squared normalization $`1/4`$, every A target phi satisfies
 ```math
 L_a\le\langle\psi_y|\phi\rangle\langle\phi|\psi_z\rangle\le U_a,
-\quad U_a=\frac{(1+a)(1+bc+h_a)}{16},
-\quad -L_a=\frac{\max((1-a)(1+bc+h_a),(1+a)(1-bc+h_a))}{16}.
+```
+
+```math
+U_a=\frac{(1+a)(1+bc+h_a)}{16},
+```
+
+```math
+-L_a=\frac{\max((1-a)(1+bc+h_a),(1+a)(1-bc+h_a))}{16}.
 ```
 In particular $`U_a\ge -L_a\ge0`$. C has the bounds $`L_b,U_b`$ by swapping a,b.
 
