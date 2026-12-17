@@ -172,18 +172,18 @@ This is a common project map rather than a personal lesson plan. The first 12 mi
 
 ### M28 — Many requests without coherent memory
 - **Central question:** How much joint fidelity is possible when only classical information survives, for more than two requests?
-- **Understanding target:** Explain the matching-product Gram matrix, the worst-demand convex optimization, and the universal-family combinatorial row sum; distinguish a zero-memory solution from the unsolved general positive-memory frontier.
-- **Dependencies and role:** M10–M11, M22–M24; extends the fidelity perspective to an arbitrary demand family at the zero-memory endpoint.
-- **Connection and sources:** W1, W2; [fidelity frontier](../science/fidelity-frontier.md).
+- **Understanding target:** Explain the matching-product Gram matrix, the worst-demand convex optimization, and the universal-family combinatorial row sum. For the uniform six-permutation advice model, aggregate cell sums with their demand weights and verify the exact zero-qubit optimum 5/8.
+- **Dependencies and role:** M10–M11, M22–M24; extends the fidelity perspective to arbitrary demand families and introduces the finite advice partition enumeration.
+- **Connection and sources:** W1, W2; [fidelity frontier](../science/fidelity-frontier.md), [one-bit advice](../science/one-bit-advice.md).
 
-### M29 — Robustness, evidence and boundaries
+### M29 — Robustness, advice and proof boundaries
 - **Central question:** Which bounds persist with small joint infidelity, and what is not proved?
-- **Understanding target:** Follow the conditional-entropy idea behind a robust many-request converse; distinguish a sharp theorem, a general bound, finite enumerations and a conjectured extension. Recognize the supplied Bell links, endpoint correction model and persistent-versus-transient memory distinction.
+- **Understanding target:** Follow the conditional-entropy idea behind a robust many-request converse. Reconstruct the edge-test construction with one retained logical qubit and understand why its restricted projective-Pauli upper bound does not settle arbitrary POVMs and local-unitary corrections. Distinguish a sharp theorem, an analytical bound and a finite check.
 - **Dependencies and role:** M09–M12, M18, M24, M28; integrates validity and limits rather than silently extending the model.
-- **Connection and sources:** W5; [memory law](../science/memory-law.md), [scope](../science/scope.md).
+- **Connection and sources:** W1–W5; [memory law](../science/memory-law.md), [one-bit advice](../science/one-bit-advice.md), [converse appendix](../science/advice-converses.md), [scope](../science/scope.md).
 
 ### M30 — The complete scientific story
 - **Central question:** Why is delayed demand fundamentally different from a known demand, and what is the precise scientific advance?
-- **Understanding target:** Reconstruct the conditional-state converse and common-parity construction, explain the role of the union graph and sharp two-request fidelity limit, and place them against known parity states and fixed-target routing, without asserting a general noisy-network throughput guarantee.
+- **Understanding target:** Reconstruct the conditional-state converse and common-parity construction, explain the role of the union graph and sharp two-request fidelity limit, and distinguish the new average six-permutation advice model from the base worst-demand task. State the restricted optimal score and unrestricted interval, the remaining quartet question, and distinguish all these ideal results from a noisy-network throughput guarantee.
 - **Dependencies and role:** M12–M29; synthesizes the complete project and its novelty boundary.
-- **Connection and sources:** [Model](../science/model.md), [memory law](../science/memory-law.md), [fidelity frontier](../science/fidelity-frontier.md), [related work](../science/related-work.md), [scope](../science/scope.md).
+- **Connection and sources:** [Model](../science/model.md), [memory law](../science/memory-law.md), [fidelity frontier](../science/fidelity-frontier.md), [related work](../science/related-work.md), [one-bit advice](../science/one-bit-advice.md), [scope](../science/scope.md).

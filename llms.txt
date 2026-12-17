@@ -2,11 +2,15 @@
 
 An ideal n-user star quantum switch acquires one Bell link per user, knows a family of perfect matchings, and receives the actual matching after a coherent memory cut. The exact minimum persistent hub qubits are n−2c, where c is the number of connected components of the union of allowable matchings. In partial acquisition A the minimum is |A|−2c_A. For two requests and q=n−2c, a cap k≤q has exact worst-demand whole-output squared fidelity (1+2^(-(q-k)/2))/2. No extra inter-user entanglement; every trial counts.
 
+A separate six-permutation average-demand model gives one early helper bit, then full delayed reveal. Its exact no-qubit optimum is 5/8; one retained qubit attains 5(1+1/sqrt(2))/12 (exact for binary projective readout and Pauli corrections, arbitrary early compression). Arbitrary POVMs/local unitary corrections obey upper (2+3sqrt(2)/4+sqrt(7)/2)/6; only edge-test 2+4 advice remains competitive, and unrestricted exact optimality is open.
+
 ## Scientific routes
 - [Overview and main result](README.md)
 - [Precise operational model and constructive resources](science/model.md)
 - [Exact graph and asynchronous law, robust arbitrary-family lower bound](science/memory-law.md)
 - [Sharp two-request frontier, zero-memory Gram optimization](science/fidelity-frontier.md)
+- [One-bit advice construction and partition geometry](science/one-bit-advice.md)
+- [Restricted optimum and general qubit POVM converses](science/advice-converses.md)
 - [Scientific boundaries and unresolved questions](science/scope.md)
 - [Prior work, inherited Smolin parity checks, distinction from known-target switching](science/related-work.md)
 - [Bibliography](references/references.bib)
