@@ -41,7 +41,7 @@ Call a pure state a *matching product* for $`M`$ if it is a tensor product of ma
 To see this, orient the edges along each alternating cycle of length $`2\ell`$. The coefficient matrix of a normalized maximally entangled pair in this orientation is $`2^{-1/2}U`$ for some $`2\times2`$ unitary $`U`$. With cycle vertices labelled consecutively, arrange the first matching on edges $`(1,2),(3,4),\ldots`$ and the second on $`(2,3),(4,5),\ldots,(2\ell,1)`$. The contraction in the inner product of their tensor products is
 
 ```math
-2^{-\ell}\operatorname{Tr}(\overline U_1 V_1\cdots\overline U_\ell V_\ell),
+2^{-\ell}\mathrm{Tr}(\overline U_1 V_1\cdots\overline U_\ell V_\ell),
 ```
 
 where the bar is entrywise conjugation and the $`U_i,V_i`$ include any transposes associated with the chosen edge orientation. All factors are unitary, so the trace has modulus at most $`2`$. A common edge also satisfies the same bound with $`\ell=1`$. Distinct components have disjoint vertices and their contractions multiply; summing the half-lengths gives $`\sum\ell=t`$, proving the assertion. Taking every edge state to be the canonical $`\lvert\Phi^+\rangle`$ gives equality, with positive real overlap.
@@ -52,7 +52,7 @@ Now fix an early classical flag $`f`$ of nonzero probability. Write $`\rho`$ for
 |\phi_{M,y}\rangle=U_{M,y}^{\dagger}|v_M\rangle.
 ```
 
-These are arbitrary matching products for $`M`$. The conditional all-outcomes fidelity can be written as $`\operatorname{Tr}(\rho W_M)`$, where
+These are arbitrary matching products for $`M`$. The conditional all-outcomes fidelity can be written as $`\mathrm{Tr}(\rho W_M)`$, where
 
 ```math
 W_M=\sum_y|\phi_{M,y}\rangle\langle\phi_{M,y}|\otimes E_{M,y}.
@@ -62,10 +62,10 @@ This follows directly from the Born rule, without normalizing by the late-outcom
 
 ```math
 \begin{aligned}
-\operatorname{Tr}(W_M W_N)
+\mathrm{Tr}(W_M W_N)
 &=\sum_{y,z}|\langle\phi_{M,y}|\phi_{N,z}\rangle|^2
-\operatorname{Tr}(E_{M,y}E_{N,z})\\
-&\le L^{-1}\operatorname{Tr}(I_H^2)\\
+\mathrm{Tr}(E_{M,y}E_{N,z})\\
+&\le L^{-1}\mathrm{Tr}(I_H^2)\\
 &=d_H/L\le D/L.
 \end{aligned}
 ```
@@ -85,7 +85,7 @@ Bounding the diagonal blocks by the identity and the off-diagonal block by its n
 Use this with $`A=W_M`$, $`B=W_N`$ and bound the off-diagonal operator norm by its Hilbert–Schmidt norm:
 
 ```math
-\|W_M+W_N\|\le 1+\sqrt{\operatorname{Tr}(W_M W_N)}
+\|W_M+W_N\|\le 1+\sqrt{\mathrm{Tr}(W_M W_N)}
 \le 1+\sqrt{D/L}.
 ```
 
@@ -163,11 +163,11 @@ For $`D=1`$, the previous upper bound has a particularly simple matching constru
 Their ordinary Gram matrix is exactly the real nonnegative matrix $`G`$ above, by the alternating-cycle contraction with each pair coefficient matrix proportional to the identity. Thus $`G`$ is positive semidefinite. The zero-memory optimum is
 
 ```math
-\boxed{\begin{aligned}F^*(0)&=\max_{\sigma\succeq0,\ \operatorname{Tr}\sigma=1}\min_{M\in\mathcal M}\langle v_M|\sigma|v_M\rangle\\ 
-&=\min_{p\in\Delta(\mathcal M)}\lambda_{\max}\!\left(\operatorname{diag}(\sqrt p)G\operatorname{diag}(\sqrt p)\right).\end{aligned}}
+\boxed{\begin{aligned}F^*(0)&=\max_{\sigma\succeq0,\ \mathrm{Tr}\sigma=1}\min_{M\in\mathcal M}\langle v_M|\sigma|v_M\rangle\\ 
+&=\min_{p\in\Delta(\mathcal M)}\lambda_{\max}\!\left(\mathrm{diag}(\sqrt p)G\mathrm{diag}(\sqrt p)\right).\end{aligned}}
 ```
 
-The first expression is a semidefinite program: maximize a real scalar $`f`$ subject to $`\sigma\succeq0`$, $`\operatorname{Tr}\sigma=1`$, and $`\langle v_M|\sigma|v_M\rangle\ge f`$ for every $`M`$. The density operator can be taken on the span of the $`v_M`$: projection onto that span and renormalization cannot lower any of these scores. The second expression results from finite-dimensional minimax, since the minimum over demands equals the minimum over their priors. For fixed $`p`$, maximizing over the density operator gives the largest eigenvalue of $`\sum_M p_M |v_M\rangle\langle v_M|`$. Its nonzero eigenvalues equal those of the weighted Gram matrix. The norm bound already proved gives this same value as an upper bound over every physically allowed zero-memory protocol, including arbitrary local unitary corrections.
+The first expression is a semidefinite program: maximize a real scalar $`f`$ subject to $`\sigma\succeq0`$, $`\mathrm{Tr}\sigma=1`$, and $`\langle v_M|\sigma|v_M\rangle\ge f`$ for every $`M`$. The density operator can be taken on the span of the $`v_M`$: projection onto that span and renormalization cannot lower any of these scores. The second expression results from finite-dimensional minimax, since the minimum over demands equals the minimum over their priors. For fixed $`p`$, maximizing over the density operator gives the largest eigenvalue of $`\sum_M p_M |v_M\rangle\langle v_M|`$. Its nonzero eigenvalues equal those of the weighted Gram matrix. The norm bound already proved gives this same value as an upper bound over every physically allowed zero-memory protocol, including arbitrary local unitary corrections.
 
 For attainability of the entire optimization, not merely of an average at one prior, choose any optimizer $`\sigma`$ of the semidefinite program. On the full $`n`$-qubit hub register make the POVM
 

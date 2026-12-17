@@ -22,7 +22,9 @@ For exactly two possible matchings, write $`q=n-2c`$. For a cap of $`k`$ stored 
 F^*(k)=\frac{1+2^{-(q-k)/2}}{2},\qquad 0\le k\le q.
 ```
 
-Above this cap the fidelity is one. The bound includes arbitrary user local unitary corrections, not just fixed Pauli readout. Every trial is included.
+For $`k\ge q`$ the fidelity is one. The bound includes arbitrary user local unitary corrections, not just fixed Pauli readout. Every trial is included.
+
+For a feasible deficit (at most $`q`$):
 
 | Memory below the exact optimum | Best whole-output fidelity (two demands) |
 |---:|---:|

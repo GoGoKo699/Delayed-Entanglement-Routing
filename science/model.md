@@ -44,7 +44,7 @@ where $`h_2`$ is binary entropy. The bound is one-way local-unitary recovery; it
 F^*(k)=\frac{1+2^{-(q-k)/2}}{2}.
 ```
 
-This is exact in the local-unitary model. The corresponding real-dimension upper bound is $`F^*\le(1+\sqrt{D/2^q})/2`$, also capped by one; general non-power-of-two attainment is not asserted.
+This is exact in the local-unitary model. The corresponding arbitrary integer-dimension upper bound is $`F^*\le(1+\sqrt{D/2^q})/2`$, also capped by one; general non-power-of-two attainment is not asserted.
 
 - [Zero-memory frontier](fidelity-frontier.md): for arbitrary request families the exact value is a minimax optimization of the Gram matrix of canonical Bell-product targets. For universal demand on $`n=2t`$ users this simplifies to $`2^t/\binom{2t}{t}`$.
 
