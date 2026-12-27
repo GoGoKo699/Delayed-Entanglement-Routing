@@ -39,3 +39,9 @@ The following source snapshots were compared at the model and central-result lev
 - [Quantum-Streaming-Memory](https://github.com/GoGoKo699/Quantum-Streaming-Memory/tree/f13d93a1308ff3c9868e8a64e34da2f7a3904112), README and `science/model.md`, `science/converse.md`: unknown payloads with delayed erasure flags and fixed delivery deadlines. It bounds coherent receiver space across clean cuts, not storage of a specified star entanglement resource.
 
 A wider private scientific-retrieval view was searched for switch/network/routing/matching/repeater/delayed-request claims before this targeted source review. No identical theorem appeared in that scoped comparison; neither this nor the external study establishes a universal novelty certificate.
+
+## How early descriptions change the cost
+
+[The uniform request law](advice-rates.md) uses the existing cycle overlap and component compression. The extra step bounds the number of requests that can score well with a single fixed message, then prices the set of users whose partners can remain unspecified. This timing differs from the known-target protocol of Hu et al. and the additional distributed entanglement of Miguel-Ramiro et al. discussed above. The count of cycles follows from elementary insertion. The entropy argument uses the usual log-sum inequality.
+
+The [earlier helper problem](one-bit-advice.md) counts six permutations and one bit. Its finite unrestricted interval and the asymptotic rate law answer different questions. In [Entanglement Matching Metadata](https://github.com/GoGoKo699/Entanglement-Matching-Metadata) a permutation can describe an unknown physical linkage. Here every physical link is labeled, the request selects a future output, and the whole output is scored in one trial.
