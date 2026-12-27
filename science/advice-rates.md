@@ -66,7 +66,7 @@ Fix the seed and a message. Write $`f(M)`$ for the score of this particular stra
 ```math
 \sum_{M\in C} f(M)
 \le\max_{M\in C}\sum_{L\in C}
-\min\{1,2^{k/2-j(M,L)}\}. \tag{1}
+\min\{1,2^{k/2-j(M,L)}\}. \qquad (1)
 ```
 
 To prove this, work at a fixed early flag. The user and retained hub state is common to all requests once the advice and flag have been fixed. The [two-demand argument](fidelity-frontier.md) represents the late score for $`M`$ by a positive contraction $`W_M`$. Any two corrected Bell products have overlap at most $`2^{-j(M,L)}`$ by contracting the unitaries around the cycles. Summing the squared overlaps against the traces of products of late measurement effects gives
@@ -91,7 +91,7 @@ Let $`V_t(b)`$ sum the coefficients through degree $`b`$, for an integer $`0\le 
 
 ```math
 \sum_{M\in C}f(M)\le V_t(b)+|C|\beta .
-\tag{2}
+\qquad (2)
 ```
 
 ## A hard alphabet
@@ -99,7 +99,7 @@ Let $`V_t(b)`$ sum the coefficients through degree $`b`$, for an integer $`0\le 
 For each seed, assign every request to a message with the best score. This can only improve a stochastic strategy. The resulting cells are disjoint. Summing (2) over them and averaging seeds proves
 
 ```math
-F\le K V_t(b)/N_t + \beta . \tag{3}
+F\le K V_t(b)/N_t + \beta . \qquad (3)
 ```
 
 Choose $`b=\lceil k/2+\log(1/F_0)\rceil`$ so that $`\beta\le F_0/2`$. If this exceeds $`t`$ the finite bound is unnecessary. For fixed $`\rho\lt1`$ it fits eventually. Then $`\log K\ge\log N_t-(k/2)\log t-O_{F_0}(t)`$. Stirling's estimate gives $`\log N_u=u\log u+O(u)`$ in both families. In particular $`\log N_m=(k/2)\log t+O(t)`$ uniformly, since $`x\log x`$ is bounded on the unit interval by continuity at zero. The exact protocol now gives the claimed threshold and additive bound.
