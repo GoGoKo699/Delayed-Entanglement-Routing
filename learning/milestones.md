@@ -182,8 +182,8 @@ This is a common project map rather than a personal lesson plan. The first 12 mi
 - **Dependencies and role:** M09–M12, M18, M24, M28; integrates validity and limits rather than silently extending the model.
 - **Connection and sources:** W1–W5; [memory law](../science/memory-law.md), [one-bit advice](../science/one-bit-advice.md), [converse appendix](../science/advice-converses.md), [scope](../science/scope.md).
 
-### M30 — The complete scientific story
-- **Central question:** Why is delayed demand fundamentally different from a known demand, and what is the precise scientific advance?
-- **Understanding target:** Reconstruct the conditional-state converse and common-parity construction, explain the role of the union graph and sharp two-request fidelity limit, and distinguish the new average six-permutation advice model from the base worst-demand task. State the restricted optimal score and unrestricted interval, the remaining quartet question, and distinguish all these ideal results from a noisy-network throughput guarantee.
+### M30 — How much advance information replaces memory?
+- **Central question:** How can a list of close matchings limit an arbitrary helper message, even when a fixed infidelity is allowed?
+- **Understanding target:** Reconstruct the conditional-state converse and common-parity construction, explain the role of the union graph and sharp two-request fidelity limit, and distinguish the new average six-permutation advice model from the base worst-demand task. Derive the prefix alphabet and the cycle count. Use the list bound and a paid membership mask to recover the interior fidelity exponent. Explain why erasing advice reduces mutual information and leaves the hard alphabet large. Keep the unresolved quartet separate.
 - **Dependencies and role:** M12–M29; synthesizes the complete project and its novelty boundary.
-- **Connection and sources:** [Model](../science/model.md), [memory law](../science/memory-law.md), [fidelity frontier](../science/fidelity-frontier.md), [related work](../science/related-work.md), [one-bit advice](../science/one-bit-advice.md), [scope](../science/scope.md).
+- **Connection and sources:** [Model](../science/model.md), [memory law](../science/memory-law.md), [fidelity frontier](../science/fidelity-frontier.md), [related work](../science/related-work.md), [advice rates](../science/advice-rates.md), [one-bit advice](../science/one-bit-advice.md), [scope](../science/scope.md).

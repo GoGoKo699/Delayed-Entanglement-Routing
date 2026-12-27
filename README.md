@@ -4,6 +4,19 @@
 
 Consider an ideal star network with one Bell link per user. The hub is told a family of possible perfect matchings in advance, but learns the actual demand only later. It may process the hub halves, keep unlimited classical information, and compress its remaining quantum system before this demand arrives. All users must receive their requested Bell pairs in the same trial.
 
+## How much can a helper tell the hub in advance?
+
+For a uniform request on **2t users**, storing half as many qubits as users still costs about half the request entropy in early bits to attain any fixed positive whole-product fidelity. A shorter message can name some pairs and identify a group whose members will all pair among themselves. The hub can compress that group before learning its internal matching.
+
+More generally, let the stored fraction tend to $`\rho\lt1`$. For mean fidelity at least $`F_0\in(0,1]`$, the two ways of charging for advice give different leading costs.
+
+| Advice budget | Minimum cost to leading order |
+| --- | --- |
+| Fixed message length | $`(1-\rho)t\log_2 t`$ bits |
+| Mutual information | $`F_0(1-\rho)t\log_2 t`$ bits |
+
+This applies to both bipartite permutations and all perfect matchings. [The proof and construction](science/advice-rates.md) give the exact alphabet for perfect delivery, the fidelity exponent at positive subcritical rates and the memory threshold without advice. The six-user calculation below addresses a separate finite question.
+
 ## Principal results
 
 For $`n`$ users, form the graph containing every edge in any allowed matching. If this graph has $`c`$ connected components, the exact minimum persistent hub memory, in qubits, is
@@ -67,6 +80,7 @@ Sister project: [Entanglement Matching Metadata](https://github.com/GoGoKo699/En
 | Exact graph law, online acquisition, robust converse | [Memory law](science/memory-law.md) |
 | Optimal two-demand fidelity and zero-memory optimization | [Fidelity frontier](science/fidelity-frontier.md) |
 | One early helper bit, six-user construction, restricted optimum and unrestricted bounds | [One-bit advice](science/one-bit-advice.md), [converse appendix](science/advice-converses.md) |
+| Advice thresholds, fidelity exponent and closed groups | [Uniform demands](science/advice-rates.md) |
 | Significance and boundaries | [Scope](science/scope.md) |
 | Prior work and attribution | [Related work](science/related-work.md), [bibliography](references/references.bib) |
 
@@ -82,6 +96,7 @@ From the repository root, with Python 3.11+:
 python -m pip install -r verification/requirements.txt
 python verification/verify_matching_memory.py
 python verification/verify_one_bit_advice.py
+python verification/verify_advice_rates.py
 python verification/check_navigation.py
 ```
 

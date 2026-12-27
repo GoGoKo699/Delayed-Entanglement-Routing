@@ -9,6 +9,7 @@ A separate six-permutation average-demand model gives one early helper bit, then
 - [Precise operational model and constructive resources](science/model.md)
 - [Exact graph and asynchronous law, robust arbitrary-family lower bound](science/memory-law.md)
 - [Sharp two-request frontier, zero-memory Gram optimization](science/fidelity-frontier.md)
+- [Uniform requests, cost of early advice, closed submatchings, fidelity decay and no-advice threshold](science/advice-rates.md)
 - [One-bit advice construction and partition geometry](science/one-bit-advice.md)
 - [Restricted optimum and general qubit POVM converses](science/advice-converses.md)
 - [Scientific boundaries and unresolved questions](science/scope.md)

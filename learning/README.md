@@ -5,6 +5,7 @@ The aim is to understand how a small amount of **classical choice information** 
 - [Start the 30-milestone understanding map](milestones.md).
 - [Start with the scientific model](../science/model.md).
 - [Explore one early advice bit and one retained qubit](../science/one-bit-advice.md).
+- [Compare message length and information for large switches](../science/advice-rates.md).
 - [Read the exact memory law](../science/memory-law.md) or [the fidelity frontier](../science/fidelity-frontier.md).
 
 ## One educational anchor
@@ -34,4 +35,8 @@ The numbered references W1–W6 below identify **sections**, not chapters the re
 4. Entropy is in bits. A conditional state of rank at most the retained quantum dimension has entropy no greater than the base-two logarithm of that dimension. The project applies this to the conditional user state, *not* the unconditional mixture over hub flags.
 5. Bell pairs have two commuting parity observables on their two qubits. Tensor-product Paulis are developed in W4, but the graph of possible pairing requests, intersecting stabilizer algebras, logical basis changes and alternating-cycle overlap calculation are project-specific bridges.
 
-The background phase (M01–M12) builds this language from local state objects to the complete task. The innovation phase (M13–M30) establishes the exact law, the constructive saving and the fidelity frontier, ending with the one-bit tradeoff, scientific consequences and boundaries. The map is about the project's intrinsic ideas, independent of any reader's current skills.
+### From six permutations to many users
+
+For eight users and two retained qubits, leave two pairs unresolved. Count the completions in each family, then divide the number of demands by the number of completions. The answers are 12 messages for permutations and 35 for arbitrary matchings. Use W1 and W2 to see why a common hub state bounds the sum of scores across many requests. Then apply W5 to compare the true law with independent advice and demand. Try erasing half the exact messages. This halves the mutual information while preserving every original label in the alphabet. [Follow the proof](../science/advice-rates.md).
+
+The background phase (M01–M12) builds this language from local state objects to the complete task. The innovation phase (M13–M30) establishes the exact law, the constructive saving and the fidelity frontier, ending with the one-bit tradeoff, the growing-family advice laws, scientific consequences and boundaries. The map is about the project's intrinsic ideas, independent of any reader's current skills.
