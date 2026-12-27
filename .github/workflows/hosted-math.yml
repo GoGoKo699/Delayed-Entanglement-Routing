@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: '904843e393bbf49e2b00c873b8ea6ea5e2193638'
+      CAPTURE_REVISION: '5306a6c54ec1e8d213ecf23ca9dc2f580181fc6a'
       PROOF_PAGE: 'science/advice-rates.md'
     steps:
       - name: Check out validation helper source
