@@ -106,6 +106,12 @@ See [verification](verification/README.md) for expected results and their limita
 
 The resource is the dimension of the persistent hub register at the specified cut, not total installed hardware, total entanglement cost, latency, generation rate, or lifetime. All original user-hub links are supplied and counted; no extra interclient quantum links or shared entanglement are furnished. Exact online memory is measured after each acquired subset is processed. The fidelity law uses one-way hub messages and endpoint local unitary corrections, with the entire target matching scored jointly. The advice-assisted result uses an average over a specific uniform six-demand family, not the base worst-demand score. A general positive-memory fidelity frontier for more than two requests, unrestricted approximate endpoint LOCC, noisy hardware and physical routing costs remain separate questions.
 
+## How valuable is a partial hint about either of two future matchings?
+
+For two equally likely Bell matching requests, the entire optimum at fixed hub qubits and a mutual information budget is attained by symmetric binary advice and a biased early measurement.
+
+[Derivation](science/binary-advice.md) · [Worked connection](learning/README.md) · [Finite check](verification/check_binary_advice.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

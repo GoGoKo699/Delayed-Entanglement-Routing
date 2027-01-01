@@ -30,3 +30,7 @@ The navigation check verifies local links and the milestone identifier count; it
 The [advice-rate checks](verify_advice_rates.py) generate bipartite requests through seven pairs and unrestricted requests through six. They count alternating components directly and compare every prefix cell with the largest allowable component product for every qubit cap. At six pairs, unrestricted matchings have 30 distance-one neighbors. Using the bipartite count gives only 15.
 
 Through five bipartite pairs the script builds actual Bell vectors, checks cyclic-shift Gram bounds and compares a paid closed set with an arbitrary fixed set. For four pairs with two selected pairs, the former scores 1/4. With a fixed choice of two users on each side, the tested procedure can fall to 1/16. The script also computes mutual information from the joint law of a prefix and its erased version. Expect two PASS lines. These checks corroborate the finite ingredients of the [asymptotic proof](../science/advice-rates.md).
+
+## How valuable is a partial hint about either of two future matchings?
+
+From the project root run `python3 verification/check_binary_advice.py` with assertions enabled. Expect `OK` on the final line. The [derivation](../science/binary-advice.md) explains the finite example and its limits.
