@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: '37f2eb50061272ce72839be57f7640b5b8284a1b'
+      CAPTURE_REVISION: 'f1fe132fd991689ef94cd56ae8ca227ebc918740'
       PROOF_PAGE: 'science/binary-advice.md'
     steps:
       - name: Check out validation helper source
