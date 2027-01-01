@@ -24,3 +24,6 @@ A separate six-permutation average-demand model gives one early helper bit, then
 - [Commands and expected finite checks](verification/README.md)
 
 Distinctions to preserve: target uncertainty is not the uncertainty of Bell-link arrival order; persistent hub quantum dimension is not transient width; whole-output squared fidelity is not per-pair fidelity; all-trial deterministic performance is not heralded success; the sharp positive-memory formula is for two demands and an integer qubit cap under local unitary endpoint correction. Generalized Smolin-state stabilizer structure and MUB tools are inherited; the operational optimal resource law is the contribution. No claim of unrestricted approximate LOCC, general multi-demand frontier, or hardware/latency advantage.
+
+How valuable is a partial hint about either of two future matchings?
+For two equally likely Bell matching requests, the entire optimum at fixed hub qubits and a mutual information budget is attained by symmetric binary advice and a biased early measurement. See science/binary-advice.md for the assumptions and proof, learning/README.md for the intuition and verification/check_binary_advice.py for the finite check.
